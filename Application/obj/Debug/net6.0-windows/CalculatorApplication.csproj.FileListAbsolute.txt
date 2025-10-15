@@ -1,0 +1,15 @@
+/workspaces/Windows-Form-Calculator/Application/bin/Debug/net6.0-windows/CalculatorApplication
+/workspaces/Windows-Form-Calculator/Application/bin/Debug/net6.0-windows/CalculatorApplication.deps.json
+/workspaces/Windows-Form-Calculator/Application/bin/Debug/net6.0-windows/CalculatorApplication.runtimeconfig.json
+/workspaces/Windows-Form-Calculator/Application/bin/Debug/net6.0-windows/CalculatorApplication.dll
+/workspaces/Windows-Form-Calculator/Application/bin/Debug/net6.0-windows/CalculatorApplication.pdb
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.AssemblyInfoInputs.cache
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.AssemblyInfo.cs
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.csproj.CoreCompileInputs.cache
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.sourcelink.json
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.dll
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/refint/CalculatorApplication.dll
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.pdb
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/CalculatorApplication.genruntimeconfig.cache
+/workspaces/Windows-Form-Calculator/Application/obj/Debug/net6.0-windows/ref/CalculatorApplication.dll
